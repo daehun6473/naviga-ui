@@ -1,0 +1,1 @@
+<template><h1>Home</h1><p>로그인 성공</p></template>
